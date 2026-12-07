@@ -2105,11 +2105,13 @@
     e2:{ open:'2027-01-05', close:'2027-02-15T23:59', results:'2027-03-01', closeLabel:'closes 15 Feb' },
     e3:{ open:'2027-01-19', close:'2027-03-01T23:59', results:'2027-03-15', closeLabel:'closes 1 Mar' },
   };
+  // RESULTS SWITCH — an edition shows "Results announced" ONLY when its value here is true.
+  // Until then it stays "Under review" after applications close, whatever the date.
+  const RESULTS_PUBLISHED = { e1:false, e2:false, e3:false };
   function statusOf(ed){ var n=Date.now(), d=EDATES[ed];
     if(n<Date.parse(d.open)) return 'upcoming';
     if(n<Date.parse(d.close)) return 'open';
-    if(n<Date.parse(d.results)) return 'review';
-    return 'results'; }
+    return RESULTS_PUBLISHED[ed] ? 'results' : 'review'; }
   function locked(ed){ return statusOf(ed)==='results'; }
   const EDITIONS = {
     e1: { label: 'Edition I',   overview: 'e1', pages: { audition:'audition',    concerts:'concerts',    apply:'apply' } },
