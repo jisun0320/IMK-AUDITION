@@ -783,6 +783,30 @@
   .hh-tab .hh-st.st-review,.hh-tab .hh-st.st-results{display:table;}
   .hh-tab span{display:block;}
   @media(max-width:720px){.hh-tab span{display:none;}}
+
+  /* ===== v15: winners notice (gold) ===== */
+  .ecard .estamp.done{border-color:#D9B45A;background:rgba(7,21,39,.7);color:#F3D88E;box-shadow:0 0 0 4px rgba(217,180,90,.25);}
+  .ecard .estamp.done::after{content:"View winners \2192";display:block;margin-top:6px;font-size:10px;letter-spacing:.16em;color:#fff;opacity:.85;text-align:center;}
+  .hh-tab .hh-st.st-results{border-color:#D9B45A;background:rgba(217,180,90,.16);color:#F3D88E;}
+  .wed.gold{margin-top:40px;padding:6px;background:linear-gradient(135deg,#8A6A1F,#E8CB7A 25%,#B8902F 50%,#F2DC98 75%,#9C7624);box-shadow:0 18px 50px rgba(120,90,20,.18);}
+  .wed.gold .gband{background:#fffdf7;border:1px solid #E6CF8E;padding:clamp(28px,4vw,48px) clamp(18px,4vw,48px);text-align:center;position:relative;}
+  .wed.gold .gband::before{content:"";position:absolute;inset:10px;border:1px solid rgba(184,144,47,.45);pointer-events:none;}
+  .gkick{font-size:11px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:#A07A22;}
+  .gtitle{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.6vw,42px);color:var(--navy);margin:10px 0 6px;}
+  .gsub{color:var(--muted);font-size:14px;margin:0;}
+  .ggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:34px 0 30px;position:relative;}
+  @media(max-width:760px){.ggrid{grid-template-columns:1fr;}}
+  .gwin{background:#fff;border:1px solid #E2C877;border-top:4px solid #C9A245;padding:24px 16px 22px;}
+  .gwin .wl{width:54px;height:34px;color:#C9A245;display:block;margin:0 auto 6px;}
+  .gcat{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:#A07A22;}
+  .gname{font-family:var(--serif);font-size:clamp(22px,2.4vw,28px);color:var(--navy);margin:8px 0 10px;line-height:1.2;}
+  .gtag{display:inline-block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#fff;background:linear-gradient(90deg,#B8902F,#D9B45A);padding:4px 10px;}
+  .gconcert{font-size:14.5px;color:var(--text);line-height:1.8;margin:0;}
+  .gconcert b{color:var(--navy);font-weight:600;}
+  .gthanks{margin:14px 0 0;font-family:var(--serif);font-style:italic;font-size:17px;color:#8A6A1F;}
+
+  .wed.gold{scroll-margin-top:96px;}
+  @media(max-width:760px){.gconcert br{display:none;}}
 </style>
 <script>
   // Image path fallback: if a photo is not found in images/, try the same file next to index.html (and vice versa).
@@ -1971,18 +1995,22 @@
       <div class="wrap">
         <div class="eyebrow">Results</div>
         <h2 style="font-size:clamp(28px,3.4vw,42px);font-weight:400">Announcement</h2>
-        <div class="wed" style="--ac:#2F5C9E">
-          <div class="wed-h"><b>Edition I</b><span>3 January 2027 · Dvořák Hall, Rudolfinum, Prague</span></div>
-          <div class="wgrid"><div class="wcard"><div class="wph"></div><div class="wcat">Piano</div><div class="wname">To be announced</div></div><div class="wcard"><div class="wph"></div><div class="wcat">Violin</div><div class="wname">To be announced</div></div><div class="wcard"><div class="wph"></div><div class="wcat">Cello</div><div class="wname">To be announced</div></div></div>
+        <div class="wed gold" id="win-e1" style="--ac:#2F5C9E">
+          <div class="gband">
+            <div class="gkick">Official announcement</div>
+            <h3 class="gtitle">Edition I — Winners</h3>
+            <p class="gsub">IMK International Concerto Audition · Beethoven, Triple Concerto in C major, Op. 56</p>
+            <div class="ggrid">
+            <div class="gwin"><svg class="wl" viewBox="0 0 64 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M32 36C20 34 11 26 8 12"/><path d="M32 36c12-2 21-10 24-24"/></g><g fill="currentColor"><ellipse cx="9" cy="10" rx="2.2" ry="4.5" transform="rotate(-20 9 10)"/><ellipse cx="11.5" cy="18" rx="2.2" ry="4.5" transform="rotate(-40 11.5 18)"/><ellipse cx="16" cy="25" rx="2.2" ry="4.5" transform="rotate(-58 16 25)"/><ellipse cx="22.5" cy="31" rx="2.2" ry="4.5" transform="rotate(-72 22.5 31)"/><ellipse cx="55" cy="10" rx="2.2" ry="4.5" transform="rotate(20 55 10)"/><ellipse cx="52.5" cy="18" rx="2.2" ry="4.5" transform="rotate(40 52.5 18)"/><ellipse cx="48" cy="25" rx="2.2" ry="4.5" transform="rotate(58 48 25)"/><ellipse cx="41.5" cy="31" rx="2.2" ry="4.5" transform="rotate(72 41.5 31)"/></g></svg><div class="gcat">Piano</div><div class="gname">Dritsas, Stavros</div><div class="gtag">Winner</div></div>
+            <div class="gwin"><svg class="wl" viewBox="0 0 64 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M32 36C20 34 11 26 8 12"/><path d="M32 36c12-2 21-10 24-24"/></g><g fill="currentColor"><ellipse cx="9" cy="10" rx="2.2" ry="4.5" transform="rotate(-20 9 10)"/><ellipse cx="11.5" cy="18" rx="2.2" ry="4.5" transform="rotate(-40 11.5 18)"/><ellipse cx="16" cy="25" rx="2.2" ry="4.5" transform="rotate(-58 16 25)"/><ellipse cx="22.5" cy="31" rx="2.2" ry="4.5" transform="rotate(-72 22.5 31)"/><ellipse cx="55" cy="10" rx="2.2" ry="4.5" transform="rotate(20 55 10)"/><ellipse cx="52.5" cy="18" rx="2.2" ry="4.5" transform="rotate(40 52.5 18)"/><ellipse cx="48" cy="25" rx="2.2" ry="4.5" transform="rotate(58 48 25)"/><ellipse cx="41.5" cy="31" rx="2.2" ry="4.5" transform="rotate(72 41.5 31)"/></g></svg><div class="gcat">Violin</div><div class="gname">Chen, Yeeyeung</div><div class="gtag">Winner</div></div>
+            <div class="gwin"><svg class="wl" viewBox="0 0 64 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M32 36C20 34 11 26 8 12"/><path d="M32 36c12-2 21-10 24-24"/></g><g fill="currentColor"><ellipse cx="9" cy="10" rx="2.2" ry="4.5" transform="rotate(-20 9 10)"/><ellipse cx="11.5" cy="18" rx="2.2" ry="4.5" transform="rotate(-40 11.5 18)"/><ellipse cx="16" cy="25" rx="2.2" ry="4.5" transform="rotate(-58 16 25)"/><ellipse cx="22.5" cy="31" rx="2.2" ry="4.5" transform="rotate(-72 22.5 31)"/><ellipse cx="55" cy="10" rx="2.2" ry="4.5" transform="rotate(20 55 10)"/><ellipse cx="52.5" cy="18" rx="2.2" ry="4.5" transform="rotate(40 52.5 18)"/><ellipse cx="48" cy="25" rx="2.2" ry="4.5" transform="rotate(58 48 25)"/><ellipse cx="41.5" cy="31" rx="2.2" ry="4.5" transform="rotate(72 41.5 31)"/></g></svg><div class="gcat">Cello</div><div class="gname">Chae, Taewoong</div><div class="gtag">Winner</div></div>
+            </div>
+            <p class="gconcert">The winners will perform with the North Czech Philharmonic Orchestra under Nayden Todorov<br>at the New Year’s Concert · <b>3 January 2027 · Dvořák Hall, Rudolfinum, Prague</b></p>
+            <p class="gthanks">Congratulations to the winners, and our sincere thanks to every applicant.</p>
+          </div>
         </div>
-        <div class="wed" style="--ac:#B07A2E">
-          <div class="wed-h"><b>Edition II</b><span>14 May 2027 · Víctor Villegas Auditorium, Murcia</span></div>
-          <div class="wgrid"><div class="wcard"><div class="wph"></div><div class="wcat">Piano</div><div class="wname">To be announced</div></div></div>
-        </div>
-        <div class="wed" style="--ac:#2E6E5E">
-          <div class="wed-h"><b>Edition III</b><span>29 May 2027 · Ehrbar Hall, Vienna</span></div>
-          <div class="wgrid"><div class="wcard"><div class="wph"></div><div class="wcat">Conducting</div><div class="wname">To be announced</div></div><div class="wcard"><div class="wph"></div><div class="wcat">Violin</div><div class="wname">To be announced</div></div><div class="wcard"><div class="wph"></div><div class="wcat">Flute</div><div class="wname">To be announced</div></div></div>
-        </div>
+        
+        
       </div>
     </section>
   </div>
@@ -2107,7 +2135,7 @@
   };
   // RESULTS SWITCH — an edition shows "Results announced" ONLY when its value here is true.
   // Until then it stays "Under review" after applications close, whatever the date.
-  const RESULTS_PUBLISHED = { e1:false, e2:false, e3:false };
+  const RESULTS_PUBLISHED = { e1:true, e2:false, e3:false };
   function statusOf(ed){ var n=Date.now(), d=EDATES[ed];
     if(n<Date.parse(d.open)) return 'upcoming';
     if(n<Date.parse(d.close)) return 'open';
@@ -2131,7 +2159,7 @@
     const parts = (location.hash || '#hub').slice(1).split('/');
     let id = parts[0]; if (!ALL.includes(id)) id = 'hub';
     var _ed = editionOf(id);
-    if (_ed && locked(_ed)) { location.replace('#results'); return; }
+    if (_ed && locked(_ed)) { location.replace('#results/notices'); return; }
     const sub = parts[1] || DEFAULT_SUB[id];
     document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.dataset.page === id));
     const page = document.querySelector('.page[data-page="' + id + '"]');
@@ -2174,9 +2202,10 @@
         pill.className='pill'+(cls?' '+cls:''); pill.innerHTML='<span class="dot"></span>'+label; }
       var foot=card.querySelector('.efoot'); if(foot) foot.textContent=FOOT[st];
       if(st==='review'||st==='results'){ var ph=card.querySelector('.eph'); if(ph && !ph.querySelector('.estamp')){
-        var b=document.createElement('div'); b.className='estamp'; b.textContent= st==='review' ? 'Under review' : 'Results announced'; ph.appendChild(b); }
+        var b=document.createElement('div'); b.className='estamp'; b.textContent= st==='review' ? 'Under review' : 'Results announced'; if(st==='results') b.className='estamp done'; ph.appendChild(b); }
         if(pill) pill.style.display='none'; }
-      card.setAttribute('href', locked(ed)?'#results':'#'+ed);
+      card.setAttribute('href', locked(ed)?'#results/notices':'#'+ed);
+      if(locked(ed)) card.addEventListener('click',function(){ setTimeout(function(){ var t=document.getElementById('win-'+ed); if(t) t.scrollIntoView({behavior:'smooth'}); },120); });
     });
     document.querySelectorAll('.rrow[data-ed]').forEach(function(row){
       if(statusOf(row.dataset.ed)==='results'){ var pill=row.querySelector('.pill');
@@ -2201,6 +2230,7 @@
       clearTimeout(t); t=setTimeout(function(){ go(i+1); },6500);
     }
     tabs.forEach(function(b){ b.addEventListener('click',function(){
+      if(locked(b.dataset.ed)){ location.hash='#results/notices'; setTimeout(function(){ var t=document.getElementById('win-'+b.dataset.ed); if(t) t.scrollIntoView({behavior:'smooth'}); },120); return; }
       var k=slides.findIndex(function(s){ return s.dataset.ed===b.dataset.ed; }); go(k); }); });
     go(0);
     // status line under each edition tab (e.g. Edition I — Under review)
